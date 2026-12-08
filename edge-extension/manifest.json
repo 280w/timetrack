@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "TimeTrack Bridge",
+  "version": "0.1.0",
+  "description": "Send the active Edge tab URL and title to the local DSH time tracker.",
+  "permissions": ["tabs", "storage", "alarms"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "background": { "service_worker": "background.js" },
+  "options_page": "options.html",
+  "action": { "default_title": "TimeTrack Bridge" }
+}

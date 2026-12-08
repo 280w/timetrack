@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "title": "时间统计",
+    "description": "自动记录 Windows 前台应用与窗口时间，提供 24 小时时间线、类别统计和 Agent 查询工具。",
+    "detail": "docs/DETAIL.md"
+  },
+  "panel": "时间统计"
+}

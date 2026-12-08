@@ -1,0 +1,7 @@
+- insert:
+    - id: timetrack
+      name: 'dsh-timetrack-280w'
+      config:
+        port: 43110
+        sampleSeconds: 5
+        idleSeconds: 300

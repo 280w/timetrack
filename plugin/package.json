@@ -1,0 +1,54 @@
+{
+  "name": "dsh-timetrack-280w",
+  "version": "0.3.1",
+  "type": "module",
+  "description": "Local-first Windows/Android time tracking with a DSH plugin, AI summaries, and multi-device sync.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/280w/timetrack.git"
+  },
+  "homepage": "https://github.com/280w/timetrack",
+  "bugs": {
+    "url": "https://github.com/280w/timetrack/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "time-tracking",
+    "activitywatch"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "collector.ps1",
+    "assets",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}

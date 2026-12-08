@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "title": "Time tracking",
+    "description": "Automatically records the foreground Windows app and window, with a 24-hour timeline, category totals, and Agent query tools.",
+    "detail": "docs/DETAIL.md"
+  },
+  "panel": "Time tracking"
+}

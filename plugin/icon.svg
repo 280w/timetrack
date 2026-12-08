@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Time tracking">
+  <rect width="64" height="64" rx="14" fill="#1f2937"/>
+  <circle cx="32" cy="33" r="17" fill="none" stroke="#93c5fd" stroke-width="4"/>
+  <path d="M32 22v12l8 5" fill="none" stroke="#f9fafb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="33" r="2.5" fill="#f9fafb"/>
+  <path d="M23 12h18" stroke="#93c5fd" stroke-width="4" stroke-linecap="round"/>
+</svg>

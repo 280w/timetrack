@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <title>TimeTrack Bridge</title>
+  <style>
+    body { font-family: Inter, "Microsoft YaHei", sans-serif; margin: 24px; color: #1f2329; }
+    h1 { font-size: 18px; }
+    p { color: #6b7280; font-size: 13px; line-height: 1.6; }
+    label { display: block; font-size: 12px; color: #6b7280; margin: 14px 0 4px; }
+    input { width: 160px; padding: 6px 8px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 13px; }
+    button { margin-top: 12px; padding: 6px 12px; border: 1px solid #2563eb; background: #2563eb; color: #fff; border-radius: 6px; cursor: pointer; }
+    #status { margin-top: 12px; font-size: 12px; color: #6b7280; }
+  </style>
+</head>
+<body>
+  <h1>TimeTrack Bridge</h1>
+  <p>把当前 Edge 标签页的 URL 和标题发给本机时间统计（只发到 127.0.0.1，不联网）。</p>
+  <label for="port">本地端口</label>
+  <input id="port" type="number" min="1024" max="65535" />
+  <button id="save">保存并测试</button>
+  <div id="status"></div>
+  <script src="options.js"></script>
+</body>
+</html>
